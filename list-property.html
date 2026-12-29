@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>List Your Property (Demo) — ESTATEVISTA</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <div id="ev-header"></div>
+
+  <section class="ev-page-hero" style="background-image:url('images/hero/cta-banner.jpg');">
+    <div class="container">
+      <nav class="ev-breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i><span>List Your Property</span></nav>
+      <h1>List Your Property</h1>
+      <p>Interactive property submission demonstration with instant frontend image previews and localStorage persistence.</p>
+    </div>
+  </section>
+
+  <main class="ev-section">
+    <div class="container">
+      <div class="ev-demo-banner mb-4">
+        <i class="fa-solid fa-circle-info"></i>
+        <span><strong>Demonstration Submission Only:</strong> Because this is a frontend-only website without a backend server, submitted listings are saved strictly in your browser's localStorage and are <strong>not publicly published or legally verified</strong>.</span>
+      </div>
+
+      <div id="lp-confirmation" class="ev-panel border-success bg-success bg-opacity-10 d-none mb-4"></div>
+
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <div class="ev-panel">
+            <h4 class="mb-4">Property Details Form</h4>
+            <form id="ev-list-property-form" novalidate>
+              <h6 class="text-gold text-uppercase small fw-bold mb-3">1. Owner Information (Sample)</h6>
+              <div class="row g-3 mb-4">
+                <div class="col-md-4"><label class="ev-form-label" for="lp-owner">Owner Name *</label><input type="text" class="form-control ev-control" id="lp-owner" required placeholder="Full name"></div>
+                <div class="col-md-4"><label class="ev-form-label" for="lp-phone">Mobile Number *</label><input type="tel" class="form-control ev-control" id="lp-phone" required placeholder="+91 98400 00000"></div>
+                <div class="col-md-4"><label class="ev-form-label" for="lp-email">Email Address *</label><input type="email" class="form-control ev-control" id="lp-email" required placeholder="owner@example.com"></div>
+              </div>
+
+              <h6 class="text-gold text-uppercase small fw-bold mb-3">2. Property Specifications</h6>
+              <div class="row g-3 mb-4">
+                <div class="col-md-8"><label class="ev-form-label" for="lp-title">Property Title *</label><input type="text" class="form-control ev-control" id="lp-title" required placeholder="e.g. Serene Courtyard Villa"></div>
+                <div class="col-md-4">
+                  <label class="ev-form-label" for="lp-status">Listing For *</label>
+                  <select id="lp-status" class="form-select ev-control" required>
+                    <option value="sale">For Sale</option>
+                    <option value="rent">For Rent</option>
+                  </select>
+                </div>
+                <div class="col-md-4">
+                  <label class="ev-form-label" for="lp-type">Property Type *</label>
+                  <select id="lp-type" class="form-select ev-control" required>
+                    <option value="Villa">Villa</option>
+                    <option value="Apartment">Apartment</option>
+                    <option value="Independent House">Independent House</option>
+                    <option value="Penthouse">Penthouse</option>
+                    <option value="Residential Plot">Residential Plot</option>
+                    <option value="Commercial Space">Commercial Space</option>
+                    <option value="Farmhouse">Farmhouse</option>
+                    <option value="Studio Apartment">Studio Apartment</option>
+                  </select>
+                </div>
+                <div class="col-md-4">
+                  <label class="ev-form-label" for="lp-city">City *</label>
+                  <select id="lp-city" class="form-select ev-control" required>
+                    <option value="Chennai">Chennai</option><option value="Bengaluru">Bengaluru</option>
+                    <option value="Coimbatore">Coimbatore</option><option value="Madurai">Madurai</option>
+                    <option value="Hyderabad">Hyderabad</option><option value="Mumbai">Mumbai</option>
+                    <option value="Pune">Pune</option><option value="Kochi">Kochi</option><option value="Delhi">Delhi</option>
+                  </select>
+                </div>
+                <div class="col-md-4"><label class="ev-form-label" for="lp-locality">Locality</label><input type="text" class="form-control ev-control" id="lp-locality" placeholder="e.g. Adyar / Indiranagar"></div>
+                <div class="col-md-4"><label class="ev-form-label" for="lp-price">Expected Price / Monthly Rent (₹) *</label><input type="number" class="form-control ev-control" id="lp-price" required placeholder="e.g. 9500000"></div>
+                <div class="col-md-4"><label class="ev-form-label" for="lp-area">Built-up Area (sq. ft.) *</label><input type="number" class="form-control ev-control" id="lp-area" required placeholder="e.g. 1850"></div>
+                <div class="col-md-4">
+                  <label class="ev-form-label" for="lp-furnishing">Furnishing</label>
+                  <select id="lp-furnishing" class="form-select ev-control">
+                    <option value="Semi-Furnished">Semi-Furnished</option>
+                    <option value="Fully Furnished">Fully Furnished</option>
+                    <option value="Unfurnished">Unfurnished</option>
+                  </select>
+                </div>
+                <div class="col-md-6"><label class="ev-form-label" for="lp-bedrooms">Bedrooms (BHK)</label><input type="number" class="form-control ev-control" id="lp-bedrooms" min="0" max="12" value="3"></div>
+                <div class="col-md-6"><label class="ev-form-label" for="lp-bathrooms">Bathrooms</label><input type="number" class="form-control ev-control" id="lp-bathrooms" min="0" max="12" value="3"></div>
+                <div class="col-12"><label class="ev-form-label" for="lp-description">Property Description *</label><textarea id="lp-description" class="form-control ev-control" rows="4" required placeholder="Highlight architecture, interiors, lighting, and nearby amenities..."></textarea></div>
+              </div>
+
+              <h6 class="text-gold text-uppercase small fw-bold mb-3">3. Upload Photos (Frontend Preview)</h6>
+              <div class="ev-upload-zone mb-3" id="lp-upload-zone">
+                <i class="fa-solid fa-cloud-arrow-up fs-2 text-gold mb-2"></i>
+                <h6 class="mb-1">Click or Drag &amp; Drop Property Photos</h6>
+                <p class="small text-muted mb-0">Up to 6 images (JPG, PNG, WebP) — previewed right in your browser.</p>
+                <input type="file" id="lp-images" class="d-none" accept="image/*" multiple>
+              </div>
+              <div class="row g-2 mb-4" id="lp-preview-grid"></div>
+
+              <button type="submit" class="btn-ev-gold"><i class="fa-solid fa-paper-plane"></i> Save Demo Listing Locally</button>
+            </form>
+          </div>
+        </div>
+
+        <aside class="col-lg-4">
+          <div class="ev-panel mb-4">
+            <h5 class="mb-3">Why Preview on EstateVista?</h5>
+            <ul class="small text-muted ps-3 mb-0">
+              <li class="mb-2">Instant photo preview with drag-and-drop upload support.</li>
+              <li class="mb-2">Automatic integration into your local All Listings, Buy/Rent, Search, and Comparison views.</li>
+              <li class="mb-2">Indian Rupee price formatting across all cards.</li>
+              <li>Clear demonstration labelling to protect privacy.</li>
+            </ul>
+          </div>
+
+          <div class="ev-panel">
+            <h5 class="mb-3">Your Local Demo Submissions</h5>
+            <div id="ev-submitted-list"></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <div id="ev-footer"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/properties-data.js"></script>
+  <script src="js/notifications.js"></script>
+  <script src="js/favourites.js"></script>
+  <script src="js/comparison.js"></script>
+  <script src="js/property-submission.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

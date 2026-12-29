@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Enquiries (Demo) — ESTATEVISTA</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <div id="ev-header"></div>
+
+  <section class="ev-page-hero" style="background-image:url('images/hero/cta-banner.jpg');">
+    <div class="container">
+      <nav class="ev-breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i><span>My Enquiries</span></nav>
+      <h1>My Demo Enquiries</h1>
+      <p>Review visit requests, property questions, advisor messages, and contact submissions saved locally in your browser.</p>
+    </div>
+  </section>
+
+  <main class="ev-section">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 mb-4">
+        <div class="ev-demo-banner flex-grow-1">
+          <i class="fa-solid fa-circle-info"></i>
+          <span>Demonstration enquiries only — none of these records were transmitted to a real brokerage or booked as appointments.</span>
+        </div>
+        <button type="button" class="btn btn-sm btn-outline-danger" id="ev-enq-clear-btn" style="display:none;"><i class="fa-solid fa-trash-can me-1"></i> Clear All</button>
+      </div>
+      <div id="ev-enquiries-list"></div>
+    </div>
+  </main>
+
+  <div id="ev-footer"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/properties-data.js"></script>
+  <script src="js/notifications.js"></script>
+  <script src="js/favourites.js"></script>
+  <script src="js/comparison.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

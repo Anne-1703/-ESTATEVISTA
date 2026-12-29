@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="2" y="2" width="60" height="60" rx="10" fill="#0B1C2D" stroke="#C6A15B" stroke-width="3"/>
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#C6A15B" font-family="Georgia, serif" font-weight="700" font-size="26" letter-spacing="2">EV</text>
+</svg>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — ESTATEVISTA</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <div id="ev-header"></div>
+
+  <section class="ev-page-hero" style="background-image:url('images/hero/about-banner.jpg');">
+    <div class="container">
+      <nav class="ev-breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i><span>About Us</span></nav>
+      <h1>About ESTATEVISTA</h1>
+      <p>Luxury, trust, simplicity, and modern real estate technology — thoughtfully brought together in one refined property discovery experience.</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="ev-section">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6" data-aos="fade-right">
+            <div class="ev-img-zoom-wrap shadow-lg">
+              <img src="images/hero/about-banner.jpg" alt="ESTATEVISTA architectural showcase" class="w-100" style="aspect-ratio:4/3;object-fit:cover;">
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <span class="ev-eyebrow">Our Story</span>
+            <h2 class="ev-section-title">Find a Place to Call Your Own.</h2>
+            <p>ESTATEVISTA is envisioned as a contemporary international real estate agency platform tailored for India’s diverse residential and commercial landscape. From coastal pool villas in Chennai and modern flats in Bengaluru to skyline penthouses in Mumbai and heritage homes in Coimbatore, we showcase spaces that elevate everyday life.</p>
+            <p class="text-muted">Every detail — calm typography, generous architectural photography, transparent Indian Rupee pricing, and intuitive comparison tools — is designed to reduce friction and bring confidence to property discovery.</p>
+            <div class="ev-demo-banner mt-4">
+              <i class="fa-solid fa-circle-info"></i>
+              <span><strong>Showcase Note:</strong> ESTATEVISTA is a frontend-only demonstration project created to illustrate premium real estate UI/UX design. All agency details and property listings are sample content.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ev-section bg-soft">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4" data-aos="fade-up">
+            <div class="ev-feature-box">
+              <div class="ev-feature-icon"><i class="fa-solid fa-compass"></i></div>
+              <h5>Our Mission</h5>
+              <p>To make discovering residential and commercial properties intuitive, transparent, and visually inspiring for every buyer, tenant, and investor.</p>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="80">
+            <div class="ev-feature-box">
+              <div class="ev-feature-icon"><i class="fa-solid fa-eye"></i></div>
+              <h5>Our Vision</h5>
+              <p>To set a refined digital standard for real estate showcases in India — combining architectural curation with calm, customer-first technology.</p>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="160">
+            <div class="ev-feature-box">
+              <div class="ev-feature-icon"><i class="fa-solid fa-gem"></i></div>
+              <h5>Brand Values</h5>
+              <p>Clarity over clutter, craftsmanship in every interaction, honest demonstration labelling, and deep respect for the significance of choosing a home.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ev-section">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-5">
+          <div>
+            <span class="ev-eyebrow">Sample Advisory Team</span>
+            <h2 class="ev-section-title mb-0">People Behind the Showcase</h2>
+          </div>
+          <a href="agents.html" class="btn-ev-outline">View All Advisors</a>
+        </div>
+        <div class="row g-4" id="ev-agents-grid"></div>
+      </div>
+    </section>
+
+    <section class="ev-section-sm pb-5">
+      <div class="container">
+        <div class="ev-cta-banner" style="background-image:url('images/hero/cta-banner.jpg');">
+          <div class="ev-cta-inner text-center mx-auto" style="max-width:640px;">
+            <h2 class="mb-3">Ready to Explore Inspiring Spaces?</h2>
+            <p class="text-white-50 mb-4">Browse 32+ curated sample properties across 9 Indian cities or compare your top three favourites side by side.</p>
+            <div class="d-flex flex-wrap gap-3 justify-content-center">
+              <a href="properties.html" class="btn-ev-gold">Browse All Listings</a>
+              <a href="contact.html" class="btn-ev-outline-light">Contact Us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="ev-footer"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/properties-data.js"></script>
+  <script src="js/notifications.js"></script>
+  <script src="js/favourites.js"></script>
+  <script src="js/comparison.js"></script>
+  <script src="js/agents.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

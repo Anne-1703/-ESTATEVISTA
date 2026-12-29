@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frequently Asked Questions — ESTATEVISTA</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <div id="ev-header"></div>
+
+  <section class="ev-page-hero" style="background-image:url('images/hero/about-banner.jpg');">
+    <div class="container">
+      <nav class="ev-breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i><span>FAQ</span></nav>
+      <h1>Frequently Asked Questions</h1>
+      <p>Answers regarding buying, renting, visit enquiries, home loan estimates, property listings, and how this demonstration works.</p>
+    </div>
+  </section>
+
+  <main class="ev-section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-9">
+          <div class="accordion ev-accordion" id="evFaqAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">Are the properties and prices listed on ESTATEVISTA real offers?</button></h2>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#evFaqAccordion">
+                <div class="accordion-body">No. ESTATEVISTA is a frontend-only demonstration website. All 32+ sample properties, prices in Indian Rupees, verification badges, agent profiles, and testimonials are illustrative showcase content.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">How do I filter properties for buying versus renting?</button></h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#evFaqAccordion">
+                <div class="accordion-body">Use the dedicated <a href="buy.html" class="text-gold">Buy Properties</a> or <a href="rent.html" class="text-gold">Rent Properties</a> pages, or switch the Buy/Rent selector directly inside the homepage search panel and All Listings sidebar.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">What happens when I schedule a property visit?</button></h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#evFaqAccordion">
+                <div class="accordion-body">The visit enquiry form validates your details, prevents past dates, displays a confirmation summary, and saves the demonstration enquiry locally in your browser's localStorage under <a href="enquiries.html" class="text-gold">My Enquiries</a>. No real tour is booked.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">How do I compare multiple properties side by side?</button></h2>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#evFaqAccordion">
+                <div class="accordion-body">Click the compare icon on up to 3 property cards. A floating comparison bar appears at the bottom of the screen — click "Compare Now" to visit <a href="compare.html" class="text-gold">compare.html</a> where differences are highlighted automatically.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">How accurate is the Home Loan EMI Calculator?</button></h2>
+              <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#evFaqAccordion">
+                <div class="accordion-body">The calculator uses the standard reducing-balance EMI formula for accurate mathematical illustration in Indian Rupees. However, actual home loan offers, interest rates, processing charges, and insurance vary by lender.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">Are listings submitted via "List Your Property" published publicly?</button></h2>
+              <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#evFaqAccordion">
+                <div class="accordion-body">No. Submitted properties and uploaded photo previews are stored strictly inside your own browser via localStorage so you can preview them inside All Listings and Property Details without any backend server.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">Do my saved properties stay after I refresh the page?</button></h2>
+              <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#evFaqAccordion">
+                <div class="accordion-body">Yes! Saved favourites, comparison selections, recently viewed properties, enquiries, search alerts, theme preference, and demo submissions persist across browser refreshes via localStorage.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq8">How do I contact a sample property advisor?</button></h2>
+              <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#evFaqAccordion">
+                <div class="accordion-body">Visit the <a href="agents.html" class="text-gold">Agents</a> directory, click "View Profile" or "Contact", and submit the demo message form. Please note all contact numbers and emails are illustrative placeholders.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ev-panel text-center mt-5">
+            <h4 class="mb-2">Still Have Questions?</h4>
+            <p class="text-muted mb-3">Send a demonstration message through our contact page or schedule a sample visit enquiry.</p>
+            <a href="contact.html" class="btn-ev-gold">Go to Contact Page</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="ev-footer"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/properties-data.js"></script>
+  <script src="js/notifications.js"></script>
+  <script src="js/favourites.js"></script>
+  <script src="js/comparison.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

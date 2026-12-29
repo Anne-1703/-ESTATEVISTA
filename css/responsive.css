@@ -1,0 +1,187 @@
+/* ==========================================================================
+   ESTATEVISTA — Responsive Layouts
+   Desktop | Laptop | Tablet | Mobile
+   ========================================================================== */
+
+@media (max-width: 1199.98px) {
+  .ev-navbar .nav-link {
+    padding: 8px 9px !important;
+    font-size: 0.84rem;
+  }
+  .ev-brand-tagline {
+    display: none;
+  }
+}
+
+@media (max-width: 991.98px) {
+  :root {
+    --ev-header-height: 70px;
+  }
+
+  .ev-section {
+    padding: 64px 0;
+  }
+
+  .ev-navbar-collapse {
+    background: var(--ev-surface);
+    border-top: 1px solid var(--ev-border);
+    padding: 16px 0 20px;
+    margin-top: 10px;
+    border-radius: 0 0 var(--ev-radius-lg) var(--ev-radius-lg);
+  }
+
+  .ev-navbar .nav-link {
+    padding: 11px 14px !important;
+    border-bottom: 1px solid var(--ev-border);
+  }
+
+  .ev-navbar .nav-link::after {
+    display: none;
+  }
+
+  .ev-nav-actions {
+    margin-top: 14px;
+    flex-wrap: wrap;
+    padding: 0 10px;
+  }
+
+  .ev-hero {
+    min-height: 520px;
+    padding: 72px 0 120px;
+  }
+
+  .ev-search-panel-wrap {
+    margin-top: -64px;
+  }
+
+  .ev-filter-card {
+    position: static;
+    margin-bottom: 24px;
+  }
+
+  .ev-property-card.list-view {
+    flex-direction: column;
+  }
+
+  .ev-property-card.list-view .ev-card-media {
+    width: 100%;
+    min-width: 100%;
+    aspect-ratio: 16 / 10;
+    min-height: auto;
+  }
+
+  .ev-cta-banner {
+    padding: 52px 30px;
+  }
+
+  .ev-newsletter-box {
+    padding: 36px 26px;
+  }
+
+  .ev-auth-visual {
+    min-height: 240px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .ev-announcement {
+    font-size: 0.74rem;
+    padding: 8px 34px 8px 12px;
+    text-align: left;
+  }
+
+  .ev-hero {
+    min-height: 460px;
+    padding: 56px 0 70px;
+  }
+
+  .ev-hero-stats {
+    gap: 20px;
+    margin-top: 30px;
+    padding-top: 20px;
+  }
+
+  .ev-hero-stat strong {
+    font-size: 1.4rem;
+  }
+
+  .ev-search-panel-wrap {
+    margin-top: 0;
+    padding-top: 20px;
+  }
+
+  .ev-search-tabs {
+    padding: 0 14px;
+  }
+
+  .ev-search-tab {
+    padding: 13px 14px;
+    font-size: 0.84rem;
+  }
+
+  .ev-search-body {
+    padding: 18px;
+  }
+
+  .ev-detail-main-swiper {
+    aspect-ratio: 4 / 3;
+  }
+
+  .ev-compare-table {
+    font-size: 0.82rem;
+  }
+
+  .ev-compare-table th,
+  .ev-compare-table td {
+    padding: 11px 12px;
+  }
+
+  .ev-toast-container {
+    right: 12px;
+    left: 12px;
+    bottom: 16px;
+    max-width: none;
+  }
+
+  .ev-back-to-top {
+    left: 16px;
+    bottom: 16px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .ev-footer {
+    padding: 56px 0 24px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .ev-brand-name {
+    font-size: 1.05rem;
+    letter-spacing: 0.08em;
+  }
+  .ev-brand-mark {
+    width: 34px;
+    height: 34px;
+    font-size: 1rem;
+  }
+  .ev-card-specs {
+    gap: 10px;
+    font-size: 0.78rem;
+  }
+  .ev-hero-title {
+    font-size: 2rem;
+  }
+  .btn-ev-primary,
+  .btn-ev-gold,
+  .btn-ev-outline,
+  .btn-ev-outline-light {
+    padding: 10px 20px;
+    font-size: 0.86rem;
+  }
+  .ev-lightbox {
+    padding: 12px;
+  }
+  .ev-lightbox-prev { left: 10px; }
+  .ev-lightbox-next { right: 10px; }
+}
